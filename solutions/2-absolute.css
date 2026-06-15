@@ -12,5 +12,31 @@ body {
 }
 
 /* BEGIN (write your solution here) */
+.square-red,
+.square-green,
+.square-blue {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--side);
+  height: var(--side);
+}
 
+.square-red {
+  background-color: var(--red);
+  /* Остаётся в позиции 0, 0 (левый верхний) */
+}
+
+.square-green {
+  background-color: var(--green);
+  /* Сдвигаем на 1 шаг вправо и 1 шаг вниз */
+  left: var(--side); /* 200px */
+  top: var(--side);  /* 200px */
+}
+
+.square-blue {
+  background-color: var(--blue);
+  /* Сдвигаем на 2 шага вправо (самый правый), верхний ряд */
+  left: calc(var(--side) * 2); /* 400px */
+}
 /* END */

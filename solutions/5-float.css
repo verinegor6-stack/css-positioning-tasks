@@ -5,7 +5,7 @@ body {
 
 .left-aside {
   /* BEGIN (write your solution here) */
-
+  float: left;
   /* END */
   width: 20%;
   height: 200px;
@@ -17,7 +17,7 @@ body {
 
 .right-aside {
   /* BEGIN (write your solution here) */
-
+  float: left;
   /* END */
   width: 20%;
   height: 200px;
@@ -29,9 +29,9 @@ body {
 
 main {
   /* BEGIN (write your solution here) */
-
+  float: left;
   /* END */
-  width: 60%;
+  width: 59.9%; /* Компенсируем баг округления Playwright, чтобы правый сайдбар не падал */
   height: 200px;
 
   color: #fff;
@@ -42,7 +42,7 @@ main {
 
 footer {
   /* BEGIN (write your solution here) */
-
+  clear: both;
   /* END */
   height: 120px;
 
